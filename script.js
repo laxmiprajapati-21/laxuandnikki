@@ -6,6 +6,7 @@ let activeAudioCtx = null;
 
 document.addEventListener('DOMContentLoaded', () => {
     initNavigation();
+    initMobileNavToggle();
     initHeartsAnimation();
     initLoveCounter();
     initBedtimeToggle();
@@ -25,6 +26,32 @@ function initNavigation() {
             link.classList.add('active');
         } else {
             link.classList.remove('active');
+        }
+    });
+}
+
+function initMobileNavToggle() {
+    const toggleBtn = document.getElementById('mobileNavToggle');
+    const navMenu = document.getElementById('navMenu');
+    if (!toggleBtn || !navMenu) return;
+
+    toggleBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isActive = navMenu.classList.toggle('active');
+        toggleBtn.innerHTML = isActive ? `<i class="fa-solid fa-xmark"></i>` : `<i class="fa-solid fa-bars"></i>`;
+    });
+
+    document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+            navMenu.classList.remove('active');
+            toggleBtn.innerHTML = `<i class="fa-solid fa-bars"></i>`;
+        });
+    });
+
+    document.addEventListener('click', (e) => {
+        if (!navMenu.contains(e.target) && !toggleBtn.contains(e.target)) {
+            navMenu.classList.remove('active');
+            toggleBtn.innerHTML = `<i class="fa-solid fa-bars"></i>`;
         }
     });
 }
