@@ -75,22 +75,33 @@ body {
     transition: background-color 0.4s ease, color 0.4s ease;
 }
 
-/* PROPERLY VISIBLE ROMANTIC COUPLE SHADOW WATERMARK BACKDROP */
+/* PROPERLY VISIBLE ROMANTIC HOME COUPLE PHOTO RED SHADOW WATERMARK BACKDROP */
 body::before {
     content: '';
     position: fixed;
-    top: 52%;
+    top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    width: 650px;
-    height: 650px;
+    width: 600px;
+    height: 700px;
+    max-width: 90vw;
+    max-height: 85vh;
     pointer-events: none;
     z-index: -1;
-    opacity: 0.16;
+    opacity: 0.18;
+    background-image: url('images/laxu-nikki-couple.jpg');
     background-repeat: no-repeat;
     background-position: center;
-    background-size: contain;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3Cg fill='%23E11D48'%3E%3C!-- Boy and Girl Loving Couple Shadow Silhouette --%3E%3Ccircle cx='240' cy='180' r='36'/%3E%3Ccircle cx='340' cy='192' r='32'/%3E%3Cpath d='M340 160 C370 150 390 190 380 235 C355 245 325 215 340 160 Z'/%3E%3Cpath d='M200 270 C200 220 280 220 280 270 L290 480 L190 480 Z'/%3E%3Cpath d='M300 275 C300 230 380 230 380 275 L390 480 L290 480 Z'/%3E%3C!-- Holding Hands & Floating Heart Shadow --%3E%3Cpath d='M255 295 Q290 340 330 300' stroke='%23E11D48' stroke-width='14' stroke-linecap='round' fill='none'/%3E%3Cpath d='M290 110 C290 60 335 85 290 140 C245 85 290 60 290 110 Z' fill='%23F43F5E'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: cover;
+    border-radius: 35px;
+    filter: sepia(100%) hue-rotate(315deg) saturate(600%) drop-shadow(0 0 45px rgba(225, 29, 72, 0.7));
+    mix-blend-mode: multiply;
+}
+
+body.bedtime-mode::before {
+    opacity: 0.14;
+    filter: sepia(100%) hue-rotate(315deg) saturate(500%) drop-shadow(0 0 55px rgba(225, 29, 72, 0.8));
+    mix-blend-mode: screen;
 }
 
 body.bedtime-mode::before {
