@@ -1,0 +1,12 @@
+# Environment & IDE
+.vscode/
+.idea/
+*.log
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Temporary server cache
+__pycache__/
+*.pyc

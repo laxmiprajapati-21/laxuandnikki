@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Routine Care | Laxu ❤️ Nikki</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('bedtimeMode') === 'enabled') {
+            document.documentElement.classList.add('bedtime-mode');
+        }
+    </script>
+</head>
+<body>
+
+    <!-- FLOATING HEARTS -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="navbar">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-heart"><i class="fa-solid fa-heart"></i></span>
+                <span class="brand-text">Laxu <span class="amp">&</span> Nikki</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="routine.html" class="nav-link active"><i class="fa-solid fa-sun"></i> Daily Routine</a></li>
+                    <li><a href="sleep.html" class="nav-link"><i class="fa-solid fa-moon"></i> Sleep Care</a></li>
+                    <li><a href="notes.html" class="nav-link"><i class="fa-solid fa-envelope-open-text"></i> Love Notes</a></li>
+                    <li><a href="plans.html" class="nav-link"><i class="fa-solid fa-compass"></i> Future Plans</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle-btn" id="bedtimeToggle">
+                    <i class="fa-solid fa-moon"></i> <span class="btn-text">Bedtime Mode</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+            <div class="container text-center">
+                <span class="section-subtitle light"><i class="fa-solid fa-sun"></i> Everyday Health & Care</span>
+                <h1 class="page-title">Daily Routine Care Tracker</h1>
+                <p class="page-desc">Morning (7:00 AM - 12:00 PM) • Afternoon (12:00 PM - 5:30 PM) • Evening (5:30 PM - 12:00 AM)</p>
+                
+                <!-- PROMINENT EXAM TIME DISCLAIMER BANNER -->
+                <div class="exam-disclaimer-banner" style="margin-top: 1.5rem; background: rgba(255, 255, 255, 0.2); border: 2px dashed #FDE68A; padding: 0.75rem 1.5rem; border-radius: 30px; display: inline-flex; align-items: center; gap: 0.6rem; color: #FFF; font-weight: 700; font-size: 0.95rem; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+                    <i class="fa-solid fa-triangle-exclamation" style="color: #FDE68A; font-size: 1.1rem;"></i>
+                    <span>Note: This routine will not be valid during exam time 📚⚡</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ROUTINE CONTENT -->
+        <section class="section">
+            <div class="container">
+                <div class="routine-grid" style="grid-template-columns: repeat(2, 1fr); margin-bottom: 2rem;">
+                    
+                    <!-- Morning Care (7:00 AM - 12:00 PM) -->
+                    <div class="routine-card">
+                        <div class="routine-card-header morning">
+                            <i class="fa-solid fa-sun"></i>
+                            <div>
+                                <h3>Morning Routine</h3>
+                                <small>7:00 AM - 12:00 PM</small>
+                            </div>
+                        </div>
+                        <div class="checklist-items">
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox" checked>
+                                <span class="checkmark"></span>
+                                <span class="check-label">Wake up at 7:00 AM ⏰</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox" checked>
+                                <span class="checkmark"></span>
+                                <span class="check-label">Brush & Refreshing Bath (till 7:30 AM) 🪥🧼</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">Breakfast at 7:30 AM for Nikki 🍳</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">Breakfast at 8:00 AM for Laxu 🥣</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">If Class -> Attend Class 🏫 | Otherwise -> Self Study 📚</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Afternoon Care (12:00 PM - 5:30 PM) -->
+                    <div class="routine-card">
+                        <div class="routine-card-header afternoon">
+                            <i class="fa-solid fa-cloud-sun"></i>
+                            <div>
+                                <h3>Afternoon Care</h3>
+                                <small>12:00 PM - 5:30 PM</small>
+                            </div>
+                        </div>
+                        <div class="checklist-items">
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox" checked>
+                                <span class="checkmark"></span>
+                                <span class="check-label">Lunch at 12:30 PM or 1:00 PM 🍱</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">If Class -> Attend Class 🏫 | Otherwise -> Self Study 📚</span>
+                            </label>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="routine-grid" style="grid-template-columns: repeat(2, 1fr);">
+                    
+                    <!-- Evening & Night Routine (5:30 PM - 12:00 AM) -->
+                    <div class="routine-card">
+                        <div class="routine-card-header" style="background: linear-gradient(135deg, #818CF8 0%, #4F46E5 100%); color: #FFFFFF;">
+                            <i class="fa-solid fa-moon"></i>
+                            <div>
+                                <h3>Evening & Night Routine</h3>
+                                <small>5:30 PM - 12:00 AM</small>
+                            </div>
+                        </div>
+                        <div class="checklist-items">
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">5:30 PM - 6:00 PM: Evening Snacks / Eat something ☕🥟</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">6:00 PM - 7:00 PM: Study Session 📚</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">7:00 PM: Nikki comes to Hostel from Library 🏢🚶‍♂️</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">7:30 PM: Dinner for Nikki 🍲</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">8:00 PM: Dinner for Laxu 🥗</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">8:00 PM / 8:30 PM: Nikki goes to Library 🎒</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">8:30 PM - 12:00 AM: Late Night Library Study 📖</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">12:00 AM: Nikki returns from Library & Sleeping Time 😴🌙</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- HYDRATION TRACKER (BOTTLES TRACKER) -->
+                    <div class="routine-card hydration-card">
+                        <div class="routine-card-header water">
+                            <i class="fa-solid fa-bottle-water"></i>
+                            <div>
+                                <h3>Daily Hydration Tracker</h3>
+                                <small>Min 2 Bottles • Drink as much as you can!</small>
+                            </div>
+                        </div>
+                        <div class="water-body">
+                            <div class="water-progress-circle">
+                                <span class="water-count" id="waterCount">2</span>
+                                <span class="water-max">Bottles</span>
+                            </div>
+                            <div class="water-controls">
+                                <button class="btn btn-outline" onclick="changeWater(-1)"><i class="fa-solid fa-minus"></i></button>
+                                <button class="btn btn-primary" onclick="changeWater(1)"><i class="fa-solid fa-plus"></i> Drink 1 Bottle 🍾</button>
+                            </div>
+                            <p class="water-note" id="waterStatus">Min Target Met (2 Bottles)! Drink as much more as you can! 💧</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- TOAST CONTAINER -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="footer-heart">Laxu <i class="fa-solid fa-heart" style="color: #E11D48;"></i> Nikki</p>
+            <small>&copy; 2026 Crafted with endless love by Laxu for her Nikki</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

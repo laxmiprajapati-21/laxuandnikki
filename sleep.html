@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sleep & Night Care | Laxu ❤️ Nikki</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('bedtimeMode') === 'enabled') {
+            document.documentElement.classList.add('bedtime-mode');
+        }
+    </script>
+</head>
+<body class="bedtime-mode">
+
+    <!-- FLOATING HEARTS -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- HEADER -->
+    <header class="header" id="navbar">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-heart"><i class="fa-solid fa-heart"></i></span>
+                <span class="brand-text">Laxu <span class="amp">&</span> Nikki</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="routine.html" class="nav-link"><i class="fa-solid fa-sun"></i> Daily Routine</a></li>
+                    <li><a href="sleep.html" class="nav-link active"><i class="fa-solid fa-moon"></i> Sleep Care</a></li>
+                    <li><a href="notes.html" class="nav-link"><i class="fa-solid fa-envelope-open-text"></i> Love Notes</a></li>
+                    <li><a href="plans.html" class="nav-link"><i class="fa-solid fa-compass"></i> Future Plans</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle-btn" id="bedtimeToggle">
+                    <i class="fa-solid fa-sun"></i> <span class="btn-text">Day Mode</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- PAGE BANNER -->
+        <section class="page-banner" style="background: #0F172A;">
+            <div class="container text-center">
+                <span class="section-subtitle light"><i class="fa-solid fa-moon"></i> Sleep & Rest Sanctuary</span>
+                <h1 class="page-title text-white">Sleeping Time & Wind-down Routine</h1>
+                <p class="page-desc text-light">Ensuring restful sleep, sweet dreams, and peaceful bedtime care for Laxu & Nikki.</p>
+            </div>
+        </section>
+
+        <!-- SLEEP SECTION -->
+        <section class="section sleep-section">
+            <div class="container">
+                <div class="sleep-grid">
+                    <!-- Sleep Target Clock -->
+                    <div class="sleep-card text-center">
+                        <div class="sleep-icon"><i class="fa-solid fa-bed"></i></div>
+                        <h3>Bedtime Schedule</h3>
+                        <div class="time-range">
+                            <span class="time-badge"><i class="fa-solid fa-moon"></i> 12:00 AM (Sleeping Time)</span>
+                            <span class="time-badge"><i class="fa-solid fa-sun"></i> 07:00 AM (Wake up)</span>
+                        </div>
+                        <p class="sleep-target-text">Target Sleep: <strong>7 Hours of Restful Sleep (12:00 AM - 7:00 AM)</strong></p>
+                        <div class="sleep-progress-bar">
+                            <div class="sleep-fill" style="width: 100%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Night Checklist -->
+                    <div class="sleep-card">
+                        <h3><i class="fa-solid fa-list-check"></i> Night Wind-down Checklist</h3>
+                        <div class="checklist-items dark-items">
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox" checked>
+                                <span class="checkmark"></span>
+                                <span class="check-label">Glass of water before sleeping 💧</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox" checked>
+                                <span class="checkmark"></span>
+                                <span class="check-label">Turn off phones & dim room lights 🌙</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">Set morning wake-up alarms ⏰</span>
+                            </label>
+                            <label class="check-item">
+                                <input type="checkbox" class="care-checkbox">
+                                <span class="checkmark"></span>
+                                <span class="check-label">Whisper Goodnight & Tight Sleep Hug 🤗</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Ambient Bedtime Audio Player -->
+                    <div class="sleep-card text-center">
+                        <div class="sleep-icon"><i class="fa-solid fa-music"></i></div>
+                        <h3>Relaxing Bedtime Sounds</h3>
+                        <p class="audio-desc">Soothing ambient background sounds to help Nikki & Laxu sleep peacefully.</p>
+
+                        <div class="sound-controls">
+                            <button class="sound-btn" onclick="toggleAmbientSound('rain')">
+                                <i class="fa-solid fa-cloud-rain"></i> Rain Drops
+                            </button>
+                            <button class="sound-btn" onclick="toggleAmbientSound('waves')">
+                                <i class="fa-solid fa-water"></i> Ocean Waves
+                            </button>
+                            <button class="sound-btn" onclick="toggleAmbientSound('lullaby')">
+                                <i class="fa-solid fa-heart"></i> Soft Lullaby
+                            </button>
+                        </div>
+                        <div class="audio-status" id="soundStatus">Click any sound to play bedtime ambient relaxer</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- TOAST CONTAINER -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- FOOTER -->
+    <footer class="footer" style="background: #0B1120; border-color: #1E293B;">
+        <div class="container text-center">
+            <p class="footer-heart" style="color: white;">Laxu <i class="fa-solid fa-heart" style="color: #E11D48;"></i> Nikki</p>
+            <small style="color: #64748B;">&copy; 2026 Crafted with endless love by Laxu for her Nikki</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

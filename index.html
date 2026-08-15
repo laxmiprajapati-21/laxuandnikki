@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laxu ❤️ Nikki | Our Personal Space</title>
+    <meta name="description" content="Personal Love & Care Hub for Laxmi Prajapati (Laxu) and Nikhil Prajapati (Nikki). Daily routine care, bedtime tracker, love notes, and future plans.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        if (localStorage.getItem('bedtimeMode') === 'enabled') {
+            document.documentElement.classList.add('bedtime-mode');
+        }
+    </script>
+</head>
+<body class="">
+
+    <!-- FLOATING HEARTS ANIMATION CONTAINER -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- TOP NAVIGATION HEADER (SECTIONS ON TOP ONLY) -->
+    <header class="header" id="navbar">
+        <div class="container header-container">
+            <a href="index.html" class="brand-logo">
+                <span class="logo-heart"><i class="fa-solid fa-heart"></i></span>
+                <span class="brand-text">Laxu <span class="amp">&</span> Nikki</span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="routine.html" class="nav-link"><i class="fa-solid fa-sun"></i> Daily Routine</a></li>
+                    <li><a href="sleep.html" class="nav-link"><i class="fa-solid fa-moon"></i> Sleep Care</a></li>
+                    <li><a href="notes.html" class="nav-link"><i class="fa-solid fa-envelope-open-text"></i> Love Notes</a></li>
+                    <li><a href="plans.html" class="nav-link"><i class="fa-solid fa-compass"></i> Future Plans</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle-btn" id="bedtimeToggle" title="Toggle Bedtime Theme">
+                    <i class="fa-solid fa-moon"></i> <span class="btn-text">Bedtime Mode</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- HERO / COUPLE SPOTLIGHT -->
+        <section class="hero-section">
+            <div class="container hero-content text-center">
+                <div class="romantic-badge">
+                    <i class="fa-solid fa-heart-pulse"></i> Forever & Always • Husband & Wife
+                </div>
+                <h1 class="hero-title">Our Personal Space</h1>
+                <p class="hero-subtitle">"Taking care of Nikki ❤️ Loving my Laxu every single day"</p>
+
+                <!-- REAL COUPLE PHOTO PORTRAIT WITH LOVE CAPTION -->
+                <div class="hero-photo-wrapper">
+                    <div class="couple-photo-frame">
+                        <img src="images/laxu-nikki-couple.jpg" alt="Laxmi Prajapati and Nikhil Prajapati" class="hero-couple-img">
+                        <div class="photo-caption-badge">
+                            Nikki ❤️ Laxu
+                        </div>
+                    </div>
+                    <!-- I LOVE YOU MORE AND MORE CAPTION -->
+                    <p class="photo-love-caption">
+                        <i class="fa-solid fa-heart"></i> I Love You More And More <i class="fa-solid fa-heart"></i>
+                    </p>
+                </div>
+
+                <!-- LOVE DAYS COUNTER (From 10 March 2024 to Present) -->
+                <div class="love-counter-box">
+                    <h3>Together In Love Since 10 March 2024</h3>
+                    <div class="counter-grid">
+                        <div class="count-card">
+                            <span class="count-number" id="countDays">887</span>
+                            <span class="count-unit">Days</span>
+                        </div>
+                        <div class="count-card">
+                            <span class="count-number" id="countHours">14</span>
+                            <span class="count-unit">Hours</span>
+                        </div>
+                        <div class="count-card">
+                            <span class="count-number" id="countMins">21</span>
+                            <span class="count-unit">Mins</span>
+                        </div>
+                        <div class="count-card">
+                            <span class="count-number" id="countSecs">15</span>
+                            <span class="count-unit">Secs</span>
+                        </div>
+                    </div>
+                    <p class="love-quote">"Every single day since 10th March 2024 with you is pure magic."</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container text-center">
+            <p class="footer-heart">Laxu <i class="fa-solid fa-heart" style="color: #E11D48;"></i> Nikki</p>
+            <p class="footer-text">Nikhil Prajapati & Laxmi Prajapati • Together Since 10 March 2024</p>
+            <small>&copy; 2026 Crafted with endless love by Laxu for her Nikki</small>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
