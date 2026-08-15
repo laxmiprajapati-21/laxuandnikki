@@ -1035,33 +1035,69 @@ body.bedtime-mode .romantic-badge {
 
     /* TOP HEADER & NAVBAR MOBILE SLIDE-DOWN DRAWER */
     .header-container {
-        height: 68px;
+        height: 64px;
         flex-direction: row !important;
         justify-content: space-between;
         align-items: center;
-        padding: 0 0.5rem;
-        gap: 0;
+        padding: 0 0.75rem;
+        gap: 0.5rem;
     }
 
-    .mobile-nav-toggle {
-        display: flex !important;
+    .brand-logo {
+        display: flex;
+        align-items: center;
+        gap: 0.35rem;
+        max-width: calc(100% - 105px);
+        overflow: hidden;
+    }
+
+    .logo-heart {
+        font-size: 1.2rem;
+        min-width: 1.2rem;
+    }
+
+    .brand-text {
+        font-size: 1.05rem !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        line-height: 1.2;
+    }
+
+    .brand-text .amp {
+        font-size: 1.35rem !important;
     }
 
     .header-actions {
         display: flex;
         align-items: center;
-        gap: 0.5rem;
+        gap: 0.4rem;
+        flex-shrink: 0;
         position: static !important;
         margin-top: 0 !important;
     }
 
-    .brand-text {
-        font-size: 1.2rem;
+    .theme-toggle-btn {
+        padding: 0.45rem 0.65rem !important;
+        font-size: 0.82rem !important;
+        border-radius: 12px !important;
+    }
+
+    .theme-toggle-btn .btn-text {
+        display: none !important;
+    }
+
+    .mobile-nav-toggle {
+        display: flex !important;
+        width: 38px !important;
+        height: 38px !important;
+        border-radius: 12px !important;
+        font-size: 1.15rem !important;
     }
 
     .nav-menu {
         position: absolute;
-        top: 68px;
+        top: 64px;
         left: 0;
         width: 100%;
         background-color: rgba(255, 240, 243, 0.98);
