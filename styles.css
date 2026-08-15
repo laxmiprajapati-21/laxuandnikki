@@ -1,6 +1,7 @@
 /* ==========================================================================
    LAXU & NIKKI - LOVE & COUPLE CARE WEBSITE STYLES
    Light Red Romantic Theme with Clear Loving Couple Silhouette Shadow
+   100% Responsive for Mobile / Phone, Tablet, & Desktop
    ========================================================================== */
 
 :root {
@@ -57,6 +58,7 @@ html.bedtime-mode, body.bedtime-mode {
 html {
     scroll-behavior: smooth;
     font-size: 16px;
+    -webkit-tap-highlight-color: transparent;
 }
 
 body {
@@ -217,6 +219,7 @@ body.bedtime-mode .nav-list {
     display: flex;
     align-items: center;
     gap: 0.4rem;
+    white-space: nowrap;
     transition: var(--transition);
 }
 
@@ -239,6 +242,7 @@ body.bedtime-mode .nav-list {
     display: flex;
     align-items: center;
     gap: 0.5rem;
+    white-space: nowrap;
     transition: var(--transition);
 }
 
@@ -269,69 +273,6 @@ body.bedtime-mode .nav-list {
     margin: 0 auto;
 }
 
-/* CLEAN SIMPLE BUCKET LIST LAYOUT FOR FUTURE PLANS */
-.simple-list-container {
-    background-color: var(--bg-card);
-    border-radius: var(--radius-lg);
-    border: 1px solid var(--border);
-    padding: 2.5rem 3rem;
-    box-shadow: var(--shadow-md);
-    backdrop-filter: blur(8px);
-}
-
-.list-category-title {
-    font-family: var(--font-serif);
-    font-size: 1.6rem;
-    font-weight: 800;
-    color: var(--text-main);
-    margin-bottom: 1.25rem;
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-    border-bottom: 2px solid var(--border);
-    padding-bottom: 0.6rem;
-}
-
-.simple-checklist {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-}
-
-.simple-checklist li {
-    list-style: none;
-}
-
-.check-item {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    cursor: pointer;
-    font-size: 1.05rem;
-    font-weight: 600;
-    color: var(--text-main);
-    padding: 0.75rem 1rem;
-    border-radius: var(--radius-sm);
-    transition: var(--transition);
-    border-bottom: 1px dashed var(--border);
-}
-
-.check-item:hover {
-    background-color: var(--primary-light);
-}
-
-.care-checkbox {
-    width: 22px;
-    height: 22px;
-    accent-color: var(--primary);
-    cursor: pointer;
-}
-
-.check-item input:checked + .check-label {
-    text-decoration: line-through;
-    color: var(--text-light);
-}
-
 /* HERO SECTION */
 .hero-section {
     padding: 4rem 0 5.5rem;
@@ -360,7 +301,7 @@ body.bedtime-mode .romantic-badge {
 
 .hero-title {
     font-family: var(--font-serif);
-    font-size: 3.5rem;
+    font-size: clamp(2.2rem, 6vw, 3.5rem);
     font-weight: 800;
     color: var(--text-main);
     margin-bottom: 0.75rem;
@@ -370,7 +311,7 @@ body.bedtime-mode .romantic-badge {
 .script-text {
     font-family: var(--font-script);
     color: var(--primary);
-    font-size: 4rem;
+    font-size: clamp(2.8rem, 8vw, 4rem);
     font-weight: 400;
 }
 
@@ -391,6 +332,7 @@ body.bedtime-mode .romantic-badge {
 
 .couple-photo-frame {
     position: relative;
+    width: 100%;
     max-width: 320px;
     border-radius: 28px;
     padding: 10px;
@@ -447,6 +389,11 @@ body.bedtime-mode .romantic-badge {
 .photo-love-caption i {
     color: #F43F5E;
     animation: heartbeat 1.5s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
 }
 
 /* LOVE COUNTER */
@@ -509,9 +456,13 @@ body.bedtime-mode .romantic-badge {
 }
 
 /* ROUTINE CARE SECTION */
+.section {
+    padding: 3.5rem 0;
+}
+
 .routine-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 2rem;
 }
 
@@ -549,6 +500,46 @@ body.bedtime-mode .romantic-badge {
     font-family: var(--font-serif);
     font-size: 1.15rem;
     font-weight: 700;
+}
+
+.checklist-items {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+}
+
+.check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    cursor: pointer;
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--text-main);
+    padding: 0.6rem 0.5rem;
+    border-radius: var(--radius-sm);
+    transition: var(--transition);
+    border-bottom: 1px dashed var(--border);
+}
+
+.check-item:hover {
+    background-color: var(--primary-light);
+}
+
+.care-checkbox {
+    width: 22px;
+    height: 22px;
+    min-width: 22px;
+    accent-color: var(--primary);
+    cursor: pointer;
+    margin-top: 2px;
+}
+
+.check-item input:checked + .checkmark + .check-label,
+.check-item input:checked + .check-label {
+    text-decoration: line-through;
+    color: var(--text-light);
 }
 
 /* HYDRATION WIDGET */
@@ -725,10 +716,6 @@ body.bedtime-mode .romantic-badge {
 }
 
 /* LOVE NOTES SECTION */
-.notes-section {
-    background-color: transparent;
-}
-
 .music-player-card {
     background: linear-gradient(135deg, rgba(225, 29, 72, 0.08) 0%, rgba(244, 63, 94, 0.15) 100%);
     border: 2px solid var(--border);
@@ -1001,17 +988,231 @@ body.bedtime-mode .romantic-badge {
 
 .hidden { display: none !important; }
 
-/* RESPONSIVE */
-@media (max-width: 900px) {
-    .routine-grid, .sleep-grid, .notes-grid, .plans-grid, .music-player-card {
+/* ==========================================================================
+   MOBILE & TABLET RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+
+/* TABLETS (< 992px) */
+@media (max-width: 992px) {
+    .routine-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem;
+    }
+    .sleep-grid {
         grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    .notes-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.25rem;
+    }
+}
+
+/* SMARTPHONES & MOBILE PHONES (< 768px) */
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1rem;
+    }
+
+    /* TOP HEADER & NAVBAR MOBILE OPTIMIZATION */
+    .header-container {
+        height: auto;
+        padding: 0.6rem 0;
+        flex-direction: column;
+        gap: 0.6rem;
+    }
+
+    .header-actions {
+        position: static !important;
+        margin-top: 0.2rem;
+    }
+
+    .brand-logo {
+        margin-bottom: 0.1rem;
+    }
+
+    .brand-text {
+        font-size: 1.25rem;
+    }
+
+    .nav-menu {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        padding-bottom: 4px;
+    }
+
+    .nav-list {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        width: max-content;
+        margin: 0 auto;
+        padding: 0.25rem 0.4rem;
+    }
+
+    .nav-link {
+        font-size: 0.78rem;
+        padding: 0.45rem 0.8rem;
+    }
+
+    .theme-toggle-btn {
+        font-size: 0.78rem;
+        padding: 0.4rem 0.9rem;
+    }
+
+    /* HERO SECTION MOBILE */
+    .hero-section {
+        padding: 2.5rem 0 3.5rem;
+    }
+
+    .romantic-badge {
+        font-size: 0.78rem;
+        padding: 0.35rem 0.85rem;
+    }
+
+    .hero-couple-img {
+        height: 320px;
+    }
+
+    .couple-photo-frame {
+        max-width: 270px;
+    }
+
+    .photo-love-caption {
+        font-size: 1.15rem;
+        margin-top: 1.35rem;
+    }
+
+    /* LOVE COUNTER MOBILE */
+    .love-counter-box {
+        padding: 1.5rem 1rem;
+        margin: 0 0.25rem;
+    }
+
+    .love-counter-box h3 {
+        font-size: 1.15rem;
+        margin-bottom: 1rem;
+    }
+
+    .counter-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.65rem;
+    }
+
+    .count-number {
+        font-size: 1.65rem;
+    }
+
+    .count-unit {
+        font-size: 0.72rem;
+    }
+
+    /* PAGE BANNERS */
+    .page-banner {
+        padding: 2.25rem 0;
+    }
+
+    .page-title {
+        font-size: 1.85rem;
+    }
+
+    .page-desc {
+        font-size: 0.92rem;
+    }
+
+    /* EXAM DISCLAIMER BANNER MOBILE */
+    .exam-disclaimer-banner {
+        font-size: 0.82rem !important;
+        padding: 0.6rem 1rem !important;
+        flex-direction: row;
+        text-align: center;
+        margin-top: 1rem !important;
+    }
+
+    /* ROUTINE & CHECKLISTS MOBILE */
+    .section {
+        padding: 2.25rem 0;
+    }
+
+    .checklist-items {
+        padding: 1rem 0.85rem;
+    }
+
+    .check-item {
+        font-size: 0.9rem;
+        padding: 0.6rem 0.3rem;
+    }
+
+    /* MUSIC PLAYER MOBILE */
+    .music-player-card {
         flex-direction: column;
         text-align: center;
+        padding: 1.5rem 1rem;
+        gap: 1.25rem;
     }
-    .player-left { flex-direction: column; }
-    .couple-avatars { flex-direction: column; gap: 1.5rem; }
-    .heart-pulse-center { transform: rotate(90deg); }
-    .hero-title { font-size: 2.5rem; }
-    .counter-grid { grid-template-columns: repeat(2, 1fr); }
-    .nav-list { flex-wrap: wrap; justify-content: center; }
+
+    .player-left {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .lyrics-quote-box {
+        padding: 1.25rem 1rem;
+    }
+
+    .lyric-line {
+        font-size: 0.98rem;
+    }
+
+    .lyric-line.highlight {
+        font-size: 1.15rem;
+    }
+
+    /* NOTES GRID MOBILE */
+    .notes-grid {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .add-note-box {
+        padding: 1.25rem 1rem;
+    }
+
+    .note-input-group {
+        flex-direction: column;
+    }
+
+    .note-select, .note-input, .note-input-group .btn {
+        width: 100%;
+        min-width: unset;
+    }
+
+    /* TOAST NOTIFICATIONS MOBILE */
+    .toast-container {
+        left: 1rem;
+        right: 1rem;
+        bottom: 1.25rem;
+    }
+
+    .toast {
+        font-size: 0.85rem;
+        padding: 0.85rem 1.1rem;
+    }
+}
+
+/* SMALL PHONES (< 420px) */
+@media (max-width: 420px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    .couple-photo-frame {
+        max-width: 240px;
+    }
+    .hero-couple-img {
+        height: 280px;
+    }
+    .photo-love-caption {
+        font-size: 1.05rem;
+    }
 }
