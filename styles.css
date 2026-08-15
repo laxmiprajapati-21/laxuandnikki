@@ -1315,18 +1315,121 @@ body.bedtime-mode .romantic-badge {
     }
 }
 
-/* SMALL PHONES (< 420px) */
-@media (max-width: 420px) {
+/* SMALL PHONES & NARROW DEVICES (< 480px) */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 0.75rem;
+    }
+
+    .header-container {
+        height: 60px;
+        padding: 0 0.4rem;
+    }
+
+    .brand-logo {
+        max-width: calc(100% - 85px);
+    }
+
+    .brand-text {
+        font-size: 0.95rem !important;
+    }
+
+    .brand-text .amp {
+        font-size: 1.2rem !important;
+    }
+
+    .logo-heart {
+        font-size: 1.1rem;
+        min-width: 1.1rem;
+    }
+
+    .header-actions {
+        gap: 0.3rem;
+    }
+
+    .theme-toggle-btn {
+        width: 35px !important;
+        height: 35px !important;
+        padding: 0 !important;
+        justify-content: center !important;
+        border-radius: 10px !important;
+    }
+
+    .mobile-nav-toggle {
+        width: 35px !important;
+        height: 35px !important;
+        border-radius: 10px !important;
+        font-size: 1.05rem !important;
+    }
+
     .hero-title {
-        font-size: 2rem;
+        font-size: 1.75rem !important;
+    }
+
+    .script-text {
+        font-size: 2.5rem !important;
+    }
+
+    .couple-photo-frame {
+        max-width: 230px !important;
+        padding: 6px !important;
+    }
+
+    .hero-couple-img {
+        height: 270px !important;
+    }
+
+    .photo-love-caption {
+        font-size: 1.02rem !important;
+    }
+
+    .love-counter-box {
+        padding: 1.1rem 0.6rem !important;
+    }
+
+    .counter-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 0.45rem !important;
+    }
+
+    .count-number {
+        font-size: 1.45rem !important;
+    }
+
+    .page-title {
+        font-size: 1.55rem !important;
+    }
+
+    .checklist-items {
+        padding: 0.75rem 0.5rem !important;
+    }
+
+    .check-item {
+        font-size: 0.86rem !important;
+    }
+
+    .water-progress-circle {
+        width: 95px !important;
+        height: 95px !important;
+    }
+
+    .water-count {
+        font-size: 1.7rem !important;
+    }
+}
+
+/* ULTRA SMALL PHONES & FOLD OUTERS (< 360px) */
+@media (max-width: 360px) {
+    .brand-text {
+        font-size: 0.86rem !important;
+    }
+    .brand-text .amp {
+        font-size: 1.05rem !important;
     }
     .couple-photo-frame {
-        max-width: 240px;
+        max-width: 195px !important;
     }
     .hero-couple-img {
-        height: 280px;
-    }
-    .photo-love-caption {
-        font-size: 1.05rem;
+        height: 230px !important;
     }
 }
