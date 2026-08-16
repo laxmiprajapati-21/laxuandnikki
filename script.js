@@ -128,24 +128,38 @@ function closePhotoModal() {
 }
 
 /* --------------------------------------------------------------------------
-   5. TUM HI HO MUSIC PLAYER TOGGLE
+   5. MUSIC PLAYER TOGGLES FOR LOVE NOTES WALL
    -------------------------------------------------------------------------- */
+function stopAllNotesSongs(exceptId) {
+    const songs = [
+        { id: 'tumHiHoAudio', iconId: 'playIcon', textId: 'playBtnText', defaultText: 'Play Real "Tum Hi Ho"', cardId: 'tumHiHoCard' },
+        { id: 'premKahaniAudio', iconId: 'premPlayIcon', textId: 'premPlayBtnText', defaultText: 'Play "Prem Kahani"', cardId: 'premKahaniCard' },
+        { id: 'teriMeriAudio', iconId: 'teriMeriPlayIcon', textId: 'teriMeriPlayBtnText', defaultText: 'Play "Teri Meri Prem Kahani"', cardId: 'teriMeriCard' }
+    ];
+
+    songs.forEach(song => {
+        if (song.id !== exceptId) {
+            const audio = document.getElementById(song.id);
+            const icon = document.getElementById(song.iconId);
+            const text = document.getElementById(song.textId);
+            const card = document.getElementById(song.cardId);
+
+            if (audio && !audio.paused) {
+                audio.pause();
+            }
+            if (icon) icon.className = 'fa-solid fa-play';
+            if (text) text.textContent = song.defaultText;
+            if (card) card.classList.remove('playing');
+        }
+    });
+}
+
 function toggleTumHiHo() {
+    stopAllNotesSongs('tumHiHoAudio');
     const audio = document.getElementById('tumHiHoAudio');
-    const premAudio = document.getElementById('premKahaniAudio');
     const playIcon = document.getElementById('playIcon');
     const btnText = document.getElementById('playBtnText');
     const card = document.getElementById('tumHiHoCard');
-
-    if (premAudio && !premAudio.paused) {
-        premAudio.pause();
-        const premIcon = document.getElementById('premPlayIcon');
-        const premText = document.getElementById('premPlayBtnText');
-        const premCard = document.getElementById('premKahaniCard');
-        if (premIcon) premIcon.className = 'fa-solid fa-play';
-        if (premText) premText.textContent = 'Play "Prem Kahani"';
-        if (premCard) premCard.classList.remove('playing');
-    }
 
     if (!audio) return;
 
@@ -168,21 +182,11 @@ function toggleTumHiHo() {
 }
 
 function togglePremKahani() {
+    stopAllNotesSongs('premKahaniAudio');
     const audio = document.getElementById('premKahaniAudio');
-    const tumAudio = document.getElementById('tumHiHoAudio');
     const playIcon = document.getElementById('premPlayIcon');
     const btnText = document.getElementById('premPlayBtnText');
     const card = document.getElementById('premKahaniCard');
-
-    if (tumAudio && !tumAudio.paused) {
-        tumAudio.pause();
-        const tumIcon = document.getElementById('playIcon');
-        const tumText = document.getElementById('playBtnText');
-        const tumCard = document.getElementById('tumHiHoCard');
-        if (tumIcon) tumIcon.className = 'fa-solid fa-play';
-        if (tumText) tumText.textContent = 'Play Real "Tum Hi Ho"';
-        if (tumCard) tumCard.classList.remove('playing');
-    }
 
     if (!audio) return;
 
@@ -199,6 +203,32 @@ function togglePremKahani() {
         audio.pause();
         playIcon.className = 'fa-solid fa-play';
         btnText.textContent = 'Play "Prem Kahani"';
+        if (card) card.classList.remove('playing');
+    }
+}
+
+function toggleTeriMeri() {
+    stopAllNotesSongs('teriMeriAudio');
+    const audio = document.getElementById('teriMeriAudio');
+    const playIcon = document.getElementById('teriMeriPlayIcon');
+    const btnText = document.getElementById('teriMeriPlayBtnText');
+    const card = document.getElementById('teriMeriCard');
+
+    if (!audio) return;
+
+    if (audio.paused) {
+        audio.play().then(() => {
+            playIcon.className = 'fa-solid fa-pause';
+            btnText.textContent = 'Pause "Teri Meri Prem Kahani"';
+            if (card) card.classList.add('playing');
+            showToast('🎵 Playing "Kitni Khoobsurat Hogi Teri Meri Prem Kahani" ❤️');
+        }).catch(err => {
+            showToast('🎵 Playing "Teri Meri Prem Kahani" audio track...');
+        });
+    } else {
+        audio.pause();
+        playIcon.className = 'fa-solid fa-play';
+        btnText.textContent = 'Play "Teri Meri Prem Kahani"';
         if (card) card.classList.remove('playing');
     }
 }
