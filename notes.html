@@ -64,7 +64,7 @@
             <div class="container">
 
                 <!-- REAL AASHIQUE 2 SONG PLAYER: TUM HI HO -->
-                <div class="music-player-card">
+                <div class="music-player-card" id="tumHiHoCard">
                     <div class="player-left">
                         <div class="album-art">
                             <i class="fa-solid fa-music"></i>
@@ -86,11 +86,34 @@
                     </div>
                 </div>
 
+                <!-- NEW SONG PLAYER: PREM KAHANI (KALANK TITLE TRACK) -->
+                <div class="music-player-card" id="premKahaniCard" style="margin-top: 1rem;">
+                    <div class="player-left">
+                        <div class="album-art" style="background: linear-gradient(135deg, #F43F5E 0%, #D97706 100%);">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <div class="song-info">
+                            <span class="song-badge">Romantic Melody • Kalank ❤️</span>
+                            <h3 class="song-title">Prem Kahani (Kalank Title Track) 🎶</h3>
+                            <p class="song-artist">Arijit Singh • Shilpa Rao • Pritam</p>
+                        </div>
+                    </div>
+
+                    <div class="player-right">
+                        <!-- AUTHENTIC PREM KAHANI AUDIO TRACK -->
+                        <audio id="premKahaniAudio" src="prem-kahani.mp3" loop preload="auto"></audio>
+
+                        <button class="btn btn-primary play-song-btn" id="premKahaniPlayBtn" onclick="togglePremKahani()" style="background-color: #F43F5E;">
+                            <i class="fa-solid fa-play" id="premPlayIcon"></i> <span id="premPlayBtnText">Play "Prem Kahani"</span>
+                        </button>
+                    </div>
+                </div>
+
                 <!-- LYRICS QUOTE BOX -->
                 <div class="lyrics-quote-box text-center">
-                    <p class="lyric-line">"Hum tere bin ab reh nahi sakte, tere bina kya wajood mera..."</p>
-                    <p class="lyric-line highlight">"Kyunki tum hi ho, ab tum hi ho... Zindagi ab tum hi ho!" ❤️</p>
-                    <p class="lyric-line">"Chain bhi, mera dard bhi... Meri aashiqui ab tum hi ho!"</p>
+                    <p class="lyric-line">"Tabaah ho gaye hum teri mohabbat mein..."</p>
+                    <p class="lyric-line highlight">"Main tera, main tera, main tera... Main tera raaha!" ❤️</p>
+                    <p class="lyric-line">"Kalank nahi, yeh prem hai tera!"</p>
                 </div>
 
                 <!-- CREATE NEW NOTE FORM -->
